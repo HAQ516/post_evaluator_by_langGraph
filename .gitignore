@@ -1,0 +1,5 @@
+.env
+myven/
+__pycache__/
+Essay_Evaluation_Project/conditional_workflow.ipynb
+Essay_Evaluation_Project/essay_evaluator_agent.ipynb
